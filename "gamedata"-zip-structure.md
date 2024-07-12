@@ -1,5 +1,5 @@
 * `pack.json`
-* `<nsid>/` // Rename to project's NSID
+* `<namespace>/` // Rename to project's namespace
 * * `import_data.json`
 * * `import_formatting.json` (Optional)
 * * `assets/`
@@ -16,8 +16,8 @@
 * * * `game/`
 * * * * `credits.txt`
 * * * * `languages.json`
-* * * * `version_data.json`
 * * * `tags/` (Optional)
 * * * `generic/`
 * * * * `no_scroll_cameras.json`
 * * * * `menus_that_fade.json`
+* * * * `data_keys.json`
