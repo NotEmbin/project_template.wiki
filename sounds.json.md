@@ -1,4 +1,5 @@
 The `sounds.json` file is used by the game to determine what sound files to load, and what settings to give to each sound.
+
 You can view the vanilla `sounds.json` file [here](https://github.com/NotEmbin/project_template/blob/main/gamedata/assets/fwb/sounds/sounds.json).
 
 There are 2 audio groups, `music` and `sound_effects`. A sound can be put in either group and have their volume be controlled by the volume setting/slider for the audio group.
