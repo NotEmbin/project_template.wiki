@@ -2,7 +2,7 @@ The `import_formatting.json` file is used by the game to determine how to format
 
 You can view the vanilla `import_formatting.json` file [here](https://github.com/NotEmbin/project_template/blob/main/gamedata/assets/fwb/import_formatting.json).
 
-# Basic file structure
+### Basic file structure
 Each specific texture or folder you want formatted is their own object, containing options on how to format the texture's name.
 ```json
 {
